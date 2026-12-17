@@ -28,10 +28,11 @@ Mathematician and software engineer working mainly in **Rust, C++** and **Python
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[gfd2anki](https://github.com/carlolalu/gfd2anki)** | Transforms a Greek frequency dictionary in PDF into an ANKI file (`.apkg`), generating the audio and image files for the data involved | Python |
-| **[pdfunite-tree](https://github.com/carlolalu/pdfunite-tree)** | Merges every PDF in a directory tree into one file and builds a table of contents that mirrors the folder structure | Rust |
+| **[ms-sim](https://github.com/carlolalu/ms-sim)** | A Monte-Carlo simulation with NumPy and SciPy of my master's thesis stochastic differential model | Python, NumPy, SciPy |
+| **[gfd2anki](https://github.com/carlolalu/gfd2anki)** | Transforms a Greek frequency dictionary in PDF into an ANKI package (`.apkg`), generating the audio and image files for the data involved | Python |
+| **[pdfunite-tree](https://github.com/carlolalu/pdfunite-tree)** | Merges every PDF in a directory tree into one file and builds a table of contents that mirrors the folder structure | Rust, lopdf |
 | **[masterthesis-tuebingen](https://github.com/carlolalu/masters-thesis)** | Master's thesis, double degree Tübingen / Trento — Derivation of effective equations for a stochastical model for chemotaxis | LaTeX |
-| **[mnist-neural-network](https://github.com/carlolalu/mnist-neural-network)** | Feed-forward network built from scratch, following Nielsen's *Neural Networks and Deep Learning* | Python |
+| **[mnist-neural-network](https://github.com/carlolalu/mnist-neural-network)** | Feed-forward network built from scratch, following Nielsen's *Neural Networks and Deep Learning* | Python, NumPy, Neural Networks |
 | **[metapopulation-model](https://github.com/carlolalu/metapopulation-model)** | Simulation combining the Nakazawa and Vandermeer–Carvajal metapopulation models | MATLAB |
 <!-- to write when I merge the two repositories | **[rust-chat](https://github.com/carlolalu/rust-chat)** | One chat protocol, two implementations | Rust | -->
 
